@@ -1,5 +1,5 @@
 # Image URL to use all building/pushing image targets
-IMG ?= somaz940/git-bridge:v0.8.0
+IMG ?= somaz940/git-bridge:v0.8.1
 APP_NAME := git-bridge
 MODULE := git-bridge
 
