@@ -2,6 +2,34 @@
 
 All notable changes to this project will be documented in this file.
 
+## [v0.8.1](https://github.com/somaz94/git-bridge/compare/v0.8.0...v0.8.1) (2026-12-10)
+
+### Bug Fixes
+
+- **mirror:** count an author's own amend or rebase as revised, not lost ([a4c0d79](https://github.com/somaz94/git-bridge/commit/a4c0d79e536a0622be1ab330868158ca16bd47fd))
+
+### Documentation
+
+- document push-guard holds, the console me endpoint and the revised-by-author alert line ([e18fbcf](https://github.com/somaz94/git-bridge/commit/e18fbcff7879ede20e6ad3d2832d5868f1fd5425))
+
+### Builds
+
+- **deps:** Bump the go-minor group with 4 updates (#42) ([#42](https://github.com/somaz94/git-bridge/pull/42)) ([80e384b](https://github.com/somaz94/git-bridge/commit/80e384b1afe5ab80ce42bb5ce45738fa7b727d6d))
+- **deps:** Bump the go-minor group with 2 updates (#41) ([#41](https://github.com/somaz94/git-bridge/pull/41)) ([ec7197e](https://github.com/somaz94/git-bridge/commit/ec7197e1a4e6648da5fe369226df39a5fc9e1aec))
+- **deps:** Bump the go-minor group with 4 updates (#40) ([#40](https://github.com/somaz94/git-bridge/pull/40)) ([4395352](https://github.com/somaz94/git-bridge/commit/43953528184d25eb181e23b0c2fa98a981754b17))
+- **deps:** Bump the go-minor group with 4 updates (#39) ([#39](https://github.com/somaz94/git-bridge/pull/39)) ([7304fcf](https://github.com/somaz94/git-bridge/commit/7304fcf932e93af5bb80feab6b320cdc99fc21bf))
+- **deps:** Bump docker/login-action (#38) ([#38](https://github.com/somaz94/git-bridge/pull/38)) ([6ff8e47](https://github.com/somaz94/git-bridge/commit/6ff8e475eb8ae4fd4426c7ff095d91d03612e53e))
+
+### Chores
+
+- bump version to v0.8.1 ([e6654f5](https://github.com/somaz94/git-bridge/commit/e6654f54dd91a7bb477a7df7d675ccf81dea95ae))
+
+### Contributors
+
+- somaz
+
+<br/>
+
 ## [v0.8.0](https://github.com/somaz94/git-bridge/compare/v0.7.0...v0.8.0) (2026-11-09)
 
 ### Features
